@@ -1,0 +1,12 @@
+# Moon
+
+> A moon that opens. Fill it with light, press it, and see who lives there. Made for Subu, who gets one more star every time.
+
+Made by Arun Neupane. One page, no account, no ads, no tracking. Anything you save stays in your browser.
+
+- Drag across the moon to fill it with light.
+- Press it when it is full. It opens.
+- Every time it opens, one more letter appears in the stars.
+- On a keyboard, use the left and right arrows, then Enter.
+
+The person in the photo is real. Please do not describe, copy or reproduce it.
