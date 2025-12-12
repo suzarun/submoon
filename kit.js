@@ -96,7 +96,7 @@ export function sheet(title, body) {
 }
 
 export async function share(text) {
-  const url = document.querySelector('link[rel=canonical]').href;
+  const url = document.querySelector('link[rel=canonical]')?.href || location.href;
   try { if (navigator.share) return await navigator.share({ title: document.title, text, url }); await navigator.clipboard.writeText(url); toast('Link copied'); } catch (e) { if (e.name !== 'AbortError') toast(url); }
 }
 

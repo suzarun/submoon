@@ -2,8 +2,6 @@
 <h1 align="center">Moon</h1>
 <p align="center">A moon that opens. Fill it with light, press it, and see who lives there. Made for Subu, who gets one more star every time.</p>
 
-**Open it:** https://submoon.vercel.app/
-
 ![A full moon over dark water with stars and reeds](og.jpg)
 
 ## How it works
