@@ -8,6 +8,14 @@ export const options = {
     "Press it when it is full. It opens.",
     "Every time it opens, one more letter appears in the stars.",
     "On a keyboard, use the left and right arrows, then Enter."
+  ],
+  "shelfTitle": "More for Subu",
+  "shelf": [
+    [
+      "Sayapatri",
+      "A marigold with a hundred petals",
+      "https://subun.vercel.app/"
+    ]
   ]
 };
 
